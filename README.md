@@ -14,4 +14,3 @@ actual code for them.
 
 ## 🌟 GitHub stats
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=kazevic&show_icons=true&theme=catppuccin_mocha)](https://github.com/anuraghazra/github-readme-stats)
-[![Kazevic's GitHub stats](https://github-readme-stats.vercel.app/api?username=kazevic)](https://github.com/anuraghazra/github-readme-stats)
