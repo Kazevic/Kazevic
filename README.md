@@ -1,6 +1,6 @@
 # 👋 Hello
 
-I'm a junior developer currently learning C# and PostgreSQL, and I have some knowledge of HTML, CSS, and JS too.
+I'm a junior developer currently learning web development, and I have some knowledge of C#, PostgreSQL, and Python too.
 I can also do fairly well regarding networking, system administration, system analysis, and graphic design.
 
 ## 😃 More about me
