@@ -6,5 +6,5 @@ I'm usually working on my own projects or contributing to other projects with th
 
 And that's basically it!
 
-s## 🌟 GitHub stats
+## 🌟 GitHub stats
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=kazevic&show_icons=true&theme=catppuccin_mocha)](https://github.com/anuraghazra/github-readme-stats)
