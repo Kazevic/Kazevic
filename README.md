@@ -1,16 +1,10 @@
 # 👋 Hello
 
-I'm a junior developer currently learning web development, and I have some knowledge of C#, PostgreSQL, and Python too.
-I can also do fairly well regarding networking, system administration, system analysis, and graphic design.
+I'm a developer with knowledge on JS, C#, Python, and PHP. I also do networking, system administration, and system analysis.
 
-## 😃 More about me
+I'm usually working on my own projects or contributing to other projects with things like translation work or simple fixes to the code.
 
-🧑‍💻 I'm usually contributing to open-source projects with translations, typo fixes or, maybe in the near future,
-actual code for them.
+And that's basically it!
 
-💬 You can ask me about pretty much anything; I'm always learning and always open for helping people out with whatever they need.
-
-🐧 I love Linux and am part of its community. In fact, Ive done some distrohopping before eventually settling down with CachyOS. I also tend to favor free and open-source software (FOSS), but I don't strictly use it if it's not worth it.
-
-## 🌟 GitHub stats
+s## 🌟 GitHub stats
 [![GitHub stats](https://github-readme-stats.vercel.app/api?username=kazevic&show_icons=true&theme=catppuccin_mocha)](https://github.com/anuraghazra/github-readme-stats)
