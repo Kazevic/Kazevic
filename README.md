@@ -7,4 +7,4 @@ I'm usually working on my own projects or contributing to other projects with th
 And that's basically it!
 
 ## 🌟 GitHub stats
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=kazevic&show_icons=true&theme=catppuccin_mocha)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub stats](https://github-stats-extended.vercel.app/api?username=kazevic&show_icons=true&theme=catppuccin_mocha)](https://github.com/anuraghazra/github-readme-stats)
